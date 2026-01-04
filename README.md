@@ -181,6 +181,7 @@ Here's a quick overview of the categories covered in this collection:
 - [Stats.js](https://github.com/mrdoob/stats.js) - This class provides a simple info box that will help you monitor your code performance.
 - [PerfTests](https://github.com/kogarashisan/PerfTests) - Performance tests of JavaScript inheritance models.
 - [Memory-stats.js](https://github.com/paulirish/memory-stats.js) - minimal monitor for JS Heap Size via performance memory.
+- [HardwareTest.org](https://hardwaretest.org) - Browser-based input latency and polling rate testing tool using high-resolution timers.
 
 ## Benchmark - PHP
 
